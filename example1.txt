@@ -1,1 +1,2 @@
 Example1  merge conflict
+Example1 one
